@@ -19,7 +19,7 @@ Having the source means ReCoF can fix what the original game gets wrong one docu
 ## What stays the same
 
 - The maps, the story, the sounds and the models. ReCoF doesn't ship any game files and runs on your own copy.
-- How the game plays. The balance fixes (monster damage and health, AI, ladders, collision) all switch back to the original with one option, `rc_retail_gameplay 1`.
+- How the game plays. It is the same game, one to one, with its bugs fixed and some improvements.
 - Your saves. Saves from the original game load in ReCoF.
 - Your Steam installation. ReCoF lives in a separate copy of the game, so the Steam copy keeps working as before.
 
