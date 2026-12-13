@@ -204,13 +204,15 @@ layout: home
 
 <section class="section" id="install">
 <h2>Installing</h2>
-<p class="sub">You need Cry of Fear on Steam (it's free) and Windows 10 or 11.</p>
+<p class="sub">You need Cry of Fear on Steam (it's free) and Windows 10 or 11, or Linux.</p>
 <div class="steps">
 <div class="step"><h3>Get the launcher</h3><p>Download the ReCoF Launcher. There's an installer and a portable single file.</p></div>
 <div class="step"><h3>Let it make a copy</h3><p>It finds your Cry of Fear, copies it to a folder you choose and installs ReCoF there. Every file it downloads is checked against a signed list.</p></div>
 <div class="step"><h3>Press Play</h3><p>The launcher keeps ReCoF updated and backs up your saves before each update. If an update gives you trouble, you can roll back. Your Steam game stays exactly as it was.</p></div>
 </div>
 <p class="sub after">If you're on Windows 11 with Smart App Control on, you'll need to turn it off first, since ReCoF's files aren't signed yet. The <a href="/docs/install/">install guide</a> shows how.</p>
+<p class="sub after">On Linux, one command installs the launcher. It works on Arch, Fedora, Debian, Ubuntu and the distributions based on them, openSUSE, SteamOS and Bazzite, and the launcher runs ReCoF through Steam's Proton.</p>
+<pre><code>curl -fsSL https://recof.dev/install.sh | bash</code></pre>
 </section>
 
 <section class="section" id="servers">
