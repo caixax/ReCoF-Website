@@ -20,6 +20,21 @@ Both keep their settings, backups and downloads in `%LOCALAPPDATA%\ReCoF Launche
 > [!NOTE]
 > Windows SmartScreen may warn that the file comes from an unknown publisher, since the launcher isn't signed with a paid certificate. Choose **More info**, then **Run anyway**.
 
+### On Linux
+
+Run this in a terminal:
+
+```sh
+curl -fsSL https://recof.dev/install.sh | bash
+```
+
+It works on Arch, Fedora, Debian, Ubuntu and the distributions based on them, openSUSE, SteamOS and Bazzite. It installs the launcher for your user only and adds it to your applications menu. If Steam is missing it offers to install it, and it checks the release's signature before installing anything. Run it again to update by hand, or with `--uninstall` to remove the launcher.
+
+Install Cry of Fear in Steam as usual: Steam installs it through Steam Play. The launcher then starts ReCoF through Proton, the same layer Steam uses for Windows games. Proton 11.0 is recommended, and if no Proton is installed the launcher offers to install it through Steam. You can pick another Proton build, GE-Proton included, in **Launch options**, **Proton**.
+
+> [!NOTE]
+> Don't use the old Cry of Fear Linux patcher or the `WINEDLLOVERRIDES` launch option with ReCoF. The launcher already makes Proton load ReCoF's own `opengl32.dll`, which the flashlight and the dynamic lights need, and the patcher would overwrite ReCoF's files.
+
 ## 2. Let it find Cry of Fear
 
 Start the launcher, choose your language and read the three short intro pages. It then looks for your Steam copy of Cry of Fear through Steam's own library files.
