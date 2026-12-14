@@ -49,12 +49,14 @@ When you make one:
 
 ## What's planned for campaign makers
 
-ReCoF plans a campaign kit. Nothing below exists yet and there's no date; it's here so you know where things are going. Campaigns made the way described above will keep working unchanged.
+ReCoF plans a campaign kit. None of it is released yet, and only the campaign folders and save slots are being built now; there are no dates. It's here so you know where things are going. Campaigns made the way described above will keep working unchanged.
 
 - **More keys in the `.custom` file**, such as a version, the ReCoF version a campaign needs and how many co-op players it takes. Cry of Fear ignores keys it doesn't know, so a campaign that uses them still shows up there.
-- **A folder of its own for each campaign**, used only while that campaign runs, so campaigns stop overwriting the game's files and each other's, and can be removed cleanly.
+- **A folder of its own for each campaign, old ones included**: `cryoffear\custom\<name>`. You'll extract a campaign's zip there as it is, and ReCoF uses that folder only while the campaign runs, so campaigns stop overwriting the game's files and each other's, and removing one means deleting its folder.
+- **Save slots for each campaign**, so a campaign's saves no longer take the story's slots, with a Load button beside each campaign that has saves.
 - **A complete FGD** generated from ReCoF's source, with every entity and setting documented, a **template campaign** to start from, and a console command that lists missing and conflicting files.
 - **Campaign scripts in AngelScript**, the language Sven Co-op uses on the same engine: puzzles, events and game logic written as scripts that ship with the campaign. They'd be sandboxed, with no files outside the campaign, no network and no native code, and would work the same in single player, co-op and on servers.
-- **Installing and removing campaigns from the ReCoF Launcher.**
+- **Campaign achievements** that a campaign's author defines, kept apart from ReCoF's own.
+- **A Campaigns page in the ReCoF Launcher** that lists your campaigns, installs one from its zip and removes one.
 
 Ideas and requests from campaign makers are welcome on the [Discord](https://discord.gg/m63drEUJ4v).
