@@ -7,7 +7,7 @@ description: ReCoF Server runs Cry of Fear co-op on Windows or a Linux VPS, with
 [ReCoF Server](https://github.com/caixax/ReCoF-Server) is a dedicated server for Cry of Fear co-op, for players on ReCoF. It runs on a Windows PC or a Linux VPS with no window and no game running, and takes plugins through Metamod-R and AMX Mod X.
 
 > [!IMPORTANT]
-> The server is still being tested. It starts on Windows and Linux and runs every co-op map with Metamod-R, AMX Mod X and their plugins, but games with players joining are still in testing. The first release isn't out yet. When it is, the downloads will be on the [ReCoF Server releases page](https://github.com/caixax/ReCoF-Server/releases).
+> The first release, 0.1.0, is on the [ReCoF Server releases page](https://github.com/caixax/ReCoF-Server/releases). It starts on Windows and Linux and runs every co-op map with Metamod-R, AMX Mod X and their plugins, but games with players joining over the Internet are still being tested. Players need ReCoF 0.2.5 or later.
 
 ## Why a server of its own
 
@@ -28,6 +28,7 @@ It also adds what Cry of Fear never had on a server:
 | `cryoffear/addons/metamod` | Metamod-R for Cry of Fear, from [ReCoF-Metamod](https://github.com/caixax/ReCoF-Metamod) |
 | `cryoffear/addons/amxmodx` | AMX Mod X for Cry of Fear, from [ReCoF-AMXX](https://github.com/caixax/ReCoF-AMXX) |
 | `start_server.bat` / `start_server.sh` | start scripts that check the game files first |
+| `linuxgsm-install.sh` (Linux) | puts the package into a [LinuxGSM](/docs/server/linuxgsm/) Half-Life server |
 | `cryoffear/server.cfg`, `mapcycle.txt` | the server's settings and its maps |
 | `README-SERVER.txt` | the setup guide, the same as these pages |
 
@@ -42,7 +43,7 @@ The package doesn't include Cry of Fear's own files, which come from your copy o
 
 ## Set it up
 
-1. [On Windows](/docs/server/windows/), or [on a Linux VPS](/docs/server/linux/).
+1. [On Windows](/docs/server/windows/), [on a Linux VPS](/docs/server/linux/), or [with LinuxGSM](/docs/server/linuxgsm/) if you already run game servers with it.
 2. [Server settings](/docs/server/config/): the name, a password, the difficulty, the map.
 3. Optional: plugins with [Metamod-R](/docs/server/metamod/) and [AMX Mod X](/docs/server/amxmodx/).
 

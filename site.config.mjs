@@ -29,7 +29,7 @@ export const nav = [
   },
   {
     title: 'Playing',
-    pages: ['docs/options', 'docs/multiplayer', 'docs/speedrun'],
+    pages: ['docs/options', 'docs/multiplayer', 'docs/campaigns', 'docs/speedrun'],
   },
   {
     title: 'Hosting a server',
@@ -37,6 +37,7 @@ export const nav = [
       'docs/server/index',
       'docs/server/windows',
       'docs/server/linux',
+      'docs/server/linuxgsm',
       'docs/server/config',
       'docs/server/metamod',
       'docs/server/amxmodx',
@@ -44,6 +45,6 @@ export const nav = [
   },
   {
     title: 'Project',
-    pages: ['docs/credits'],
+    pages: ['docs/verify', 'docs/credits'],
   },
 ];
