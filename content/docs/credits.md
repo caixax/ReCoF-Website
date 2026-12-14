@@ -11,7 +11,7 @@ ReCoF is made by caixax and built on [DeCoF](https://github.com/caixax/DeCoF), t
 - **Team Psykskallar** made Cry of Fear. ReCoF fixes and extends their game and ships none of its assets.
 - **Valve** made the GoldSrc engine and the Half-Life SDK that Cry of Fear is built on.
 - **BUzer** wrote the Paranoia renderer that Cry of Fear's client and OpenGL wrapper come from.
-- **cd_n0** made RebuiltSimon. ReCoF's information panel, HUD numbers, ducktap and autojump aids and other speedrun options are rebuilt from what it shows and does, but none of its code is used.
+- **cd_n0** made RebuiltSimon. ReCoF's information panel, HUD numbers, jump speed, ducktap and autojump were written from its source and follow it closely, so that code stays under the GNU GPL 3, as cd_n0 asked.
 - **YaLTeR** made BunnymodXT, whose practice commands, crosshair, timer and ideas ReCoF follows, and the fork of discord-rpc that ReCoF's Discord status uses.
 - **IlyaTsyganov** wrote the Cry of Fear LiveSplit script, whose timing rules ReCoF's run timer follows.
 - **The ReHLDS team** made ReHLDS, which ReCoF Server is a fork of, and **Metamod-R**; **the AMX Mod X team** made AMX Mod X.
